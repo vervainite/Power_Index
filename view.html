@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Power Index | Character Rankings</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="back.js" defer></script>
+</head>
+<body>
+  <div class="shell">
+    <header><a class="brand" href="#"><span class="brand-mark">+</span> POWER INDEX</a><nav><a href="#rankings">Rankings</a><a href="#compare">Compare</a><button class="button" id="addTop">+ Add character</button></nav></header>
+    <main>
+      <section class="hero"><div><div class="eyebrow">Issue 004 / live database</div><h1>POWER<br>INDEX</h1><p>Who stands above the rest?</p></div><div class="hero-note"><strong id="totalCount">06</strong>characters currently indexed<br><span id="updatedAt">SYNCED JUST NOW</span></div></section>
+      <section id="rankings"><div class="toolbar"><label class="search"><span>⌕</span><input id="search" placeholder="Search by name or universe..." aria-label="Search characters"></label><label>Universe<select id="universe" aria-label="Filter by universe"><option value="">All universes</option></select></label><label>Role<select id="role" aria-label="Filter by role"><option value="">All roles</option></select></label><label>Sort<select id="sort" aria-label="Sort characters"><option value="score">Power: high to low</option><option value="name">Name: A to Z</option></select></label></div><div class="section-head"><h2>Top 10 / leaderboard</h2><small id="resultCount">06 RESULTS</small></div><div class="leaderboard" id="cards"></div></section>
+      <section id="compare"><div class="section-head"><h2>Head to head</h2><small>SELECT TWO OPERATORS TO BEGIN</small></div><div class="compare-panel" id="comparePanel"></div></section>
+    </main>
+    <footer><span>POWER INDEX // FICTIONAL INTELLIGENCE UNIT</span><span>LOCAL DATABASE // <span id="storageStatus">READY</span></span></footer>
+  </div>
+  <dialog id="modal"><div class="modal-head"><strong id="modalTitle">NEW OPERATOR</strong><button id="closeModal" aria-label="Close">x</button></div><form id="characterForm"><div class="form-grid"><label>Character name<input name="name" required placeholder="e.g. Nova Prime"></label><label>Origin / universe<input name="universe" required placeholder="e.g. Astral Sector"></label><label>Role<select name="role"><option>Hero</option><option>Villain</option><option>Anti-Hero</option><option>Entity</option><option>Rival</option></select></label><label>Portrait URL<input name="image" placeholder="https://images..." type="url"></label><div class="stats" id="statInputs"></div></div><div class="form-actions"><button type="button" class="button alt" id="cancelModal">Cancel</button><button class="button" type="submit">Save operator</button></div></form></dialog>
+</body>
+</html>
